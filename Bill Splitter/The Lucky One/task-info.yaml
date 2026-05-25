@@ -1,0 +1,17 @@
+type: edu
+files:
+  - name: billsplitter.py
+    visible: true
+    learner_created: false
+  - name: test/__init__.py
+    learner_created: false
+  - name: test/tests.py
+    learner_created: false
+  - name: tests.py
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/175/stages/903/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Mon, 25 May 2026 17:02:18 UTC"
+record: -1
